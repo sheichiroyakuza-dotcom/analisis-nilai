@@ -1,6 +1,0 @@
-{
-  "name": "AnalisaNilai — Analisis Statistik Nilai Siswa",
-  "description": "Aplikasi web client-side untuk menganalisis nilai siswa dari file Excel (.xlsx): statistik deskriptif, ketuntasan KKM, uji normalitas, outlier Z-Score, perbandingan kelas, dan analisis butir soal.",
-  "requestFramePermissions": [],
-  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
-}
